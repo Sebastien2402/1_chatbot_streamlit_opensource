@@ -1,0 +1,25 @@
+# cache
+__pycache__/
+streamlit/__pycache__/
+.pytest_cache
+.streamlit/
+
+# virtual environments
+venv/
+venv_streamlit/
+
+# private data such as API keys
+.env
+streamlit/.env
+evaluation/.env
+
+# logs and history
+mcp_server_activity.log
+results_output_request_infracost.json
+results_history.txt
+data/
+
+streamlit/mcp_server_activity.log
+streamlit/results_output_request_infracost.json
+streamlit/results_history.txt
+streamlit/data/
